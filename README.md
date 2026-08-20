@@ -72,10 +72,10 @@ Supported retail technology operations, POS systems, and compliance.
 ## 🎓 Education
 
 **B.S. Computer Science, Minor in Mathematics** — Rhodes College, Memphis, TN · *Aug 2022 – May 2026*
-GPA: 3.52 · Presidential Scholarship · Study Abroad: Transformational Ideas in Computing (UK)
+GPA: 3.32 · Presidential Scholarship · Study Abroad: Transformational Ideas in Computing (UK)
 Relevant coursework: Data Structures & Algorithms, Operating Systems, Computer Networks, Cybersecurity, Database Systems, Software Engineering, Machine Learning
 
 ## 📫 Connect
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oluwaferanmi-bamikole-44a222309/)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:tobiloba334@gmail.com)
+
